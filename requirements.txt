@@ -1,0 +1,9 @@
+sentence-transformers>=3.0
+transformers>=4.40
+torch
+faiss-cpu
+huggingface_hub
+numpy
+pandas
+matplotlib
+tabulate
